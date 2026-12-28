@@ -836,7 +836,7 @@ body.drawing-set {
   line-height: 1.35;
 }
 
-/* ConceptStudio's flow: nine screens on a 6 x 6 grid of half-cells, with a
+/* ConceptStudio's flow: nine steps on a 6 x 6 grid of half-cells, with a
    cutting plane between the Mac's work and the rented GPU's. */
 
 .flow {

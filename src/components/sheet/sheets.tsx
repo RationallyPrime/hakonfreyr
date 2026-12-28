@@ -252,19 +252,18 @@ export function FilmsSheet() {
   )
 }
 
-// The app's nine screens as its sidebar orders them, laid out as a serpentine flow:
-// left to right, back, and left to right again. The cutting plane separates what the
-// Mac does from what the rented GPU computer does.
+// The film workflow as a serpentine: left to right, back, and left to right again.
+// The cutting plane separates what the Mac does from what the GPU workers do on demand.
 const flow = [
-  { label: 'Images', x: 1, y: 1 },
-  { label: 'Concepts', x: 3, y: 1 },
-  { label: 'Mapping', x: 5, y: 1 },
-  { label: 'Captioning', x: 5, y: 3 },
-  { label: 'Review', x: 3, y: 3 },
-  { label: 'Publish', x: 1, y: 3 },
-  { label: 'GPU pods', x: 1, y: 5 },
-  { label: 'Training', x: 3, y: 5 },
-  { label: 'Monitor', x: 5, y: 5 },
+  { label: 'World', x: 1, y: 1 },
+  { label: 'Cast', x: 3, y: 1 },
+  { label: 'Blockout', x: 5, y: 1 },
+  { label: 'Setup', x: 5, y: 3 },
+  { label: 'Takes', x: 3, y: 3 },
+  { label: 'Edit', x: 1, y: 3 },
+  { label: 'References', x: 1, y: 5 },
+  { label: 'Render', x: 3, y: 5 },
+  { label: 'Train', x: 5, y: 5 },
 ]
 
 export function ConceptStudioSheet() {
@@ -275,7 +274,7 @@ export function ConceptStudioSheet() {
       <div className="sheet-body sheet-body-drawing">
         <figure
           className="drawing flow dimensioned"
-          aria-label="ConceptStudio’s training workflow: images, concepts, mapping, captioning, review and publish on the Mac; GPU pods, training and monitor on a rented GPU computer"
+          aria-label="ConceptStudio’s film workflow: world, cast, blockout, setup, takes and edit on the Mac; encoding references, rendering takes and training adapters on GPU workers"
         >
           <DimOn side="top" figure={copy.topDim} />
           <DimOn side="left" figure={copy.sideDim} />
@@ -302,7 +301,7 @@ export function ConceptStudioSheet() {
             </ol>
             <p className="flow-plane" aria-hidden="true">
               <span className="flow-plane-above">Mac</span>
-              <span className="flow-plane-below">Rented GPU</span>
+              <span className="flow-plane-below">GPU workers</span>
             </p>
             <ol className="flow-steps">
               {flow.map((step, i) => (
