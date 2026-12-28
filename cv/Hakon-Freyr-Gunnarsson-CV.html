@@ -88,16 +88,15 @@
   <div class="contact">
     Garðabær, Iceland<br>
     +354 660-9570 · <a href="mailto:rationallyprime@gmail.com">rationallyprime@gmail.com</a><br>
-    <a href="https://hakonfreyr.com">hakonfreyr.com</a> · <a href="https://github.com/RationallyPrime">github.com/RationallyPrime</a>
+    <a href="https://hakonfreyr.com">hakonfreyr.com</a> · <a href="https://github.com/RationallyPrime">github.com/RationallyPrime</a> · <a href="https://github.com/Skrates">github.com/Skrates</a>
   </div>
 </header>
 
 <section>
   <h2>Profile</h2>
   <p class="summary num">
-    AI engineer. I build production software at the pace of a full engineering team by running my own team of AI agents:
-    1,742 pull requests merged between March and October 2026, including accounting and payroll systems that ran a
-    simulated company's month with every figure correct. Mathematics and statistics foundation (BSc mathematics, MSc AI
+    I build production software at the pace of a full engineering team by running my own team of AI agents:
+    1,742 pull requests merged between March and October 2026 with a 0.14% revert rate. Mathematics and statistics foundation (BSc mathematics, MSc AI
     and data science), with production systems in genomics, finance, travel and enterprise software. Looking for a
     full-time role building AI systems that can be trusted with real work. I trust measurements over demos.
   </p>
@@ -112,30 +111,30 @@
       <div class="dates">Mar 2026 – Oct 2026</div>
     </div>
     <p class="lede">Designed and built back-office software that AI agents operate, and the engineering organisation that
-      produces it. Build complete and verified; the company is on hold while I work full time.</p>
+      produces it. Build complete and verified; operations paused as I return to a full-time engineering role.</p>
     <ul class="num">
       <li>Built and ran the Weave, my engineering team of five AI agents: 106 merged changes a week (July to mid-September
-        2026) at 250 ISK ($2) each, with 0.14% ever reverted.
+        2026) at 250 ISK ($2) each.
         <a class="more" href="https://hakonfreyr.com/projects/the-weave/">hakonfreyr.com/projects/the-weave</a></li>
-      <li>Designed its quality system: a second agent reviews every code change before merge and finds issues in 83% of
-        them, and what reviewers catch is harvested daily into 40 standing procedures holding 414 lessons.</li>
+      <li>Designed its quality system: a second agent reviews every code change and catches something to fix in 83% of
+        them before merge, and only 0.14% of merged changes were ever reverted. What reviewers catch is harvested daily
+        into 40 standing procedures holding 414 lessons.</li>
       <li>Built seven back-office kernels (accounting, payroll, rostering, stock, payments and more). AI agents then ran a
         simulated twelve-person guesthouse's full month through six of them with no human in the loop: 180 shifts,
         payroll, stock, 14 payments and the books. The expected results were worked out blind beforehand, and all 4,913
-        figures matched (<a href="https://claude.ai/artifact/2s9dS11CxGsqxFBVUG3Akr">case file</a>).
+        figures matched (<a href="https://hakonfreyr.com/case-files/northlight-house-september-2026.html">case file</a>).
         <a class="more" href="https://hakonfreyr.com/projects/krepis/">hakonfreyr.com/projects/krepis</a></li>
-      <li>Built Sókrates, an on-premises appliance that connects a company's existing systems to those agents, with every
-        external action crash-safe, approved by a human and logged.
+      <li>Built Sókrates, an on-premises appliance that connects a company's existing systems to those agents, with
+        business rules run as executable logic (Logica in DuckDB SQL) and every external action crash-safe, approved by a human and logged.
         <a class="more" href="https://hakonfreyr.com/projects/sokrates/">hakonfreyr.com/projects/sokrates</a></li>
     </ul>
   </div>
 
   <div class="job">
     <div class="job-head">
-      <div><span class="role">Backend Engineer</span> <span class="org">· Wise lausnir</span></div>
+      <div><span class="role">Data Engineer</span> <span class="org">· Wise lausnir (Microsoft Dynamics partner)</span></div>
       <div class="dates">Oct 2024 – Mar 2026</div>
     </div>
-    <p class="lede">Microsoft Dynamics partner.</p>
     <ul>
       <li>Designed and deployed Grimoire, an internal knowledge platform on Azure that gives Claude the company's
         Confluence, GitHub and code-analysis knowledge, rolled out to every technical employee through Claude Team admin.
@@ -156,12 +155,14 @@
     <ul class="num">
       <li>Built a cash-flow forecasting model with a <strong>0.42% margin of error</strong>
         on 2.4B ISK of volume over a six-month horizon.</li>
-      <li>Automated payment reconciliation across Adyen, Teya and internal systems: unreconcilable transactions fell from
+      <li>Automated payment reconciliation and general-ledger collection bridging distributed microservices and a legacy monolith
+        across 4 payment providers (incl. Adyen, Teya), 50 payment methods and 20 currencies with FX hedging—reconstructing
+        missing lineage via joins and NLP invoice parsing: unreconcilable transactions fell from
         <strong>1 in 35 to under 1 in 1,000</strong>.</li>
       <li>Built the data platform: a Kimball star schema in Snowflake, ETL across internal and external systems, and
         Power BI reporting.</li>
-      <li>Reduced the booking department from seven contractors to two while improving its performance. Started with no
-        finance background and within months was producing annual reports that passed audit.</li>
+      <li>Reduced the booking department from seven contractors to two through automation, cutting period close from days
+        to hours. Started with no finance background and within months was producing annual reports that passed audit.</li>
     </ul>
   </div>
 
@@ -208,13 +209,13 @@
     </div>
     <div class="project wide">
       <div class="name">ConceptStudio</div>
-      <div class="meta">Swift/SwiftUI · RealityKit · Blockout (ported) · Python · RunPod · 2026</div>
-      <p>Designed and built a native Mac app for making your own AI video, about 57,000 lines of Swift. It teaches an image
-        or video model a new concept from your photos: it captions the examples, rents a GPU within a set budget and
-        returns the trained adapter (10,004 steps for US$3.99). Its Shots workspace blocks a shot in 3D, solves the camera
-        from perspective lines drawn on a location photo, and exports the control videos, masks and prompt that drive
-        generation. Shots went from first commit to merged in a week, built in four parallel lanes against contracts
-        written up front.
+      <div class="meta">Swift/SwiftUI · RealityKit · Python/FastAPI · Docker · RunPod (Pods and Serverless) · open source (MIT) · 2026</div>
+      <p>A native Mac app for directing generative films: casting, staging in 3D, takes and editing. The interface is
+        approachable: you need no machine-learning expertise and no programming to make your own short film. I did all of
+        the design and delivery myself and had AI engineers (Claude and Codex) write the code: from idea to a signed
+        version 1.1 in eleven weeks, with more than 400 merged changes, over 130,000 lines of Swift and more than 3,400
+        automated tests. The backend that runs the models is hosted on RunPod and squeezes every last drop of compute out
+        of the Blackwell line: clips of up to 15 seconds on a single 32 GB card and over a minute on a 96 GB card.
         <a class="more" href="https://hakonfreyr.com/projects/ConceptStudio/">hakonfreyr.com/projects/ConceptStudio</a></p>
     </div>
     <div class="project wide">
@@ -241,7 +242,7 @@
     </div>
     <div class="project wide">
       <div class="name">Autopod</div>
-      <div class="meta">Go · Python/FastAPI · SQLite · Cloudflare R2 · speech-to-text · LLMs</div>
+      <div class="meta">Go · Python/FastAPI · SQLite · Cloudflare R2 · speech-to-text · LLMs · 2026</div>
       <p>Drop in a video and it is published to YouTube, Spotify and Apple Podcasts with subtitles in three languages, a
         summary and clips of the most quotable moments. Shipped to multi-tenant production.
         <a class="more" href="https://hakonfreyr.com/projects/autopod/">hakonfreyr.com/projects/autopod</a></p>
