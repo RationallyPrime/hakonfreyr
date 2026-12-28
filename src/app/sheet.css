@@ -836,7 +836,7 @@ body.drawing-set {
   line-height: 1.35;
 }
 
-/* ConceptStudio's flow: nine screens on a 6 x 6 grid of half-cells, with a
+/* ConceptStudio's flow: nine steps on a 6 x 6 grid of half-cells, with a
    cutting plane between the Mac's work and the rented GPU's. */
 
 .flow {
@@ -2005,4 +2005,16 @@ body.drawing-set {
   .hive-surface-title { padding: 14px 16px; }
   .hive-evidence > div { grid-template-columns: 1fr; gap: 14px; }
   .hive-project .hive-caption { font-size: 16px; }
+}
+
+.experience-details summary {
+  cursor: pointer;
+  color: var(--drafting);
+}
+.experience-details p, .experience-details ul {
+  margin-block: 0.6em;
+}
+.experience-details ul {
+  padding-inline-start: 1.1em;
+  list-style: disc;
 }
